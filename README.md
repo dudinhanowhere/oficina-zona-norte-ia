@@ -1,20 +1,3 @@
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # 🔧 AutoCenter Norte Prime — Plataforma Web + Consultor Mecânico IA
 
 Aplicação web desenvolvida para uma oficina mecânica automotiva localizada na **Zona Norte de São Paulo (Santana / Tucuruvi)**, com foco em conversão comercial, transparência radical no diagnóstico e atendimento automatizado com Inteligência Artificial.
